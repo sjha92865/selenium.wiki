@@ -1,0 +1,2 @@
+Why the cnocops page was built as it was built?
+* bcz, now you don't have to fetch the data again n again from the API. Since there are a lot of combinations and u wanna check and compare different graphs simultaneously, we can do that now but not otherwise where you manually give the input about the graph you wanna see, there would have been a lot of ajax calls and computation for each case in the background which I mean in views.py and for javascript as well.
