@@ -6,3 +6,6 @@ https://notebooks.githubusercontent.com/view/ipynb?azure_maps_enabled=true&brows
 
 About Dataclass
 https://realpython.com/python-data-classes/
+
+What is Test Driven Development?
+In this you are forced to think about many things beforehand which includes requirements and errors....bla blah, testcases are present before the code and you progressively optimize the code.
