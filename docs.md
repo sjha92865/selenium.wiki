@@ -9,3 +9,4 @@ https://realpython.com/python-data-classes/
 
 What is Test Driven Development?
 * In this you are forced to think about many things beforehand which includes requirements and errors....bla blah, testcases are present before the code and you progressively optimize the code.
+* https://youtu.be/B1j6k2j2eJg
